@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/repo-name/static/css/main.b23456f5.css",
-    "main.js": "/repo-name/static/js/main.fab336b1.js",
-    "static/media/ctf-image-2.jpg": "/repo-name/static/media/ctf-image-2.2b618e2837fb2efedd27.jpg",
-    "static/media/ctf-image-3.jpg": "/repo-name/static/media/ctf-image-3.f2226b17ac39f7b47ed0.jpg",
-    "index.html": "/repo-name/index.html",
-    "main.b23456f5.css.map": "/repo-name/static/css/main.b23456f5.css.map",
-    "main.fab336b1.js.map": "/repo-name/static/js/main.fab336b1.js.map"
+    "main.css": "/MYSTIC_Vault/static/css/main.b23456f5.css",
+    "main.js": "/MYSTIC_Vault/static/js/main.c9b3aa7d.js",
+    "static/media/ctf-image-2.jpg": "/MYSTIC_Vault/static/media/ctf-image-2.2b618e2837fb2efedd27.jpg",
+    "static/media/ctf-image-3.jpg": "/MYSTIC_Vault/static/media/ctf-image-3.f2226b17ac39f7b47ed0.jpg",
+    "index.html": "/MYSTIC_Vault/index.html",
+    "main.b23456f5.css.map": "/MYSTIC_Vault/static/css/main.b23456f5.css.map",
+    "main.c9b3aa7d.js.map": "/MYSTIC_Vault/static/js/main.c9b3aa7d.js.map"
   },
   "entrypoints": [
     "static/css/main.b23456f5.css",
-    "static/js/main.fab336b1.js"
+    "static/js/main.c9b3aa7d.js"
   ]
 }
